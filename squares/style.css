@@ -10,3 +10,9 @@
     margin: 50px auto;
     cursor: pointer;
 }
+
+#mensagem-square {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+}
